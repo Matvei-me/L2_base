@@ -11,3 +11,5 @@ function toWeirdCase(str) {
         )
         .join(' ');
 }
+
+console.log("Weird string case")

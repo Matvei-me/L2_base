@@ -1,5 +1,0 @@
-function nthLongest(arr, n) {
-    return arr
-        .map((str, i) => ({ str, i }))
-        .sort((a, b) => b.str.length - a.str.length || a.i - b.i)[n - 1].str;
-}

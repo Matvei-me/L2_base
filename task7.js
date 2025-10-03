@@ -8,3 +8,5 @@ function wave(str) {
     }
     return result;
 }
+
+console.log(wave("hello"));

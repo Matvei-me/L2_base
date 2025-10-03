@@ -13,3 +13,4 @@ function primeFactors(n) {
     return res;
 }
 
+console.log(primeFactors(86240)); 

@@ -6,3 +6,5 @@ function expandedForm(num) {
         .filter(Boolean)
         .join(' + ');
 }
+
+console.log(12);
